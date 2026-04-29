@@ -1,0 +1,39 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2 class="mb-4">Dashboard</h2>
+
+<div class="row g-4">
+
+    <div class="col-md-3">
+        <div class="card bg-primary text-white p-3">
+            <h5>Total Books</h5>
+            <h2>150</h2>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card bg-success text-white p-3">
+            <h5>Available</h5>
+            <h2>30</h2>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card bg-warning text-white p-3">
+            <h5>Returned</h5>
+            <h2>50</h2>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card bg-danger text-white p-3">
+            <h5>Issued</h5>
+            <h2>80</h2>
+        </div>
+    </div>
+
+</div>
+
+{% endblock %}

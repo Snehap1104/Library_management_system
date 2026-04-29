@@ -1,0 +1,113 @@
+body {
+    background-color: #f4f6f9;
+    font-family: Arial, sans-serif;
+}
+
+/* ---------------- SIDEBAR ---------------- */
+.sidebar {
+    background: #1f2937;
+    min-height: 100vh;
+    padding-top: 20px;
+}
+
+.sidebar h5 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.sidebar ul {
+    padding-left: 0;
+}
+
+.sidebar ul li {
+    list-style: none;
+    margin: 10px 0;
+}
+
+.sidebar ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    display: block;
+    padding: 10px 15px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.sidebar ul li a:hover {
+    background: #2563eb;
+    color: #fff;
+}
+
+/* ---------------- MAIN CONTENT ---------------- */
+.main-content {
+    padding: 20px;
+}
+
+/* ---------------- CARDS ---------------- */
+.card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Dashboard colored cards */
+.bg-primary {
+    background: linear-gradient(135deg, #4f46e5, #3b82f6) !important;
+}
+
+.bg-success {
+    background: linear-gradient(135deg, #22c55e, #16a34a) !important;
+}
+
+.bg-warning {
+    background: linear-gradient(135deg, #facc15, #eab308) !important;
+    color: #000 !important;
+}
+
+.bg-danger {
+    background: linear-gradient(135deg, #ef4444, #dc2626) !important;
+}
+
+/* ---------------- TABLE ---------------- */
+table {
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+table th {
+    background: #1f2937;
+    color: white;
+}
+
+table td, table th {
+    padding: 12px;
+}
+
+/* ---------------- BUTTONS ---------------- */
+.btn {
+    border-radius: 6px;
+}
+
+/* ---------------- LOGIN PAGE ---------------- */
+.login-box {
+    width: 350px;
+    margin: 100px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* ---------------- RESPONSIVE ---------------- */
+@media (max-width: 768px) {
+    .sidebar {
+        min-height: auto;
+    }
+}

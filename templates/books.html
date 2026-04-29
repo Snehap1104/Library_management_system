@@ -1,0 +1,114 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2 class="mb-4">Books Management</h2>
+
+<!-- ADD BOOK FORM -->
+<div class="card mb-4">
+    <div class="card-header bg-primary text-white">
+        Add New Book
+    </div>
+
+    <div class="card-body">
+
+        <form method="POST" action="{{ url_for('save_book') }}">
+
+            <div class="row">
+
+                <div class="col-md-4 mb-2">
+                    <input type="text" name="name" class="form-control" placeholder="Book Name" required>
+                </div>
+
+                <div class="col-md-4 mb-2">
+                    <input type="text" name="isbn" class="form-control" placeholder="ISBN" required>
+                </div>
+
+                <div class="col-md-4 mb-2">
+                    <input type="number" name="quantity" class="form-control" placeholder="Quantity" required>
+                </div>
+
+            </div>
+
+            <div class="row">
+
+                <div class="col-md-3 mb-2">
+                    <input type="number" name="authorid" class="form-control" placeholder="Author ID" required>
+                </div>
+
+                <div class="col-md-3 mb-2">
+                    <input type="number" name="categoryid" class="form-control" placeholder="Category ID" required>
+                </div>
+
+                <div class="col-md-3 mb-2">
+                    <input type="number" name="publisherid" class="form-control" placeholder="Publisher ID" required>
+                </div>
+
+                <div class="col-md-3 mb-2">
+                    <input type="number" name="rackid" class="form-control" placeholder="Rack ID" required>
+                </div>
+
+            </div>
+
+            <button type="submit" class="btn btn-success">
+                Add Book
+            </button>
+
+        </form>
+
+    </div>
+</div>
+
+<!-- BOOK LIST -->
+<div class="card">
+    <div class="card-header bg-dark text-white">
+        Book List
+    </div>
+
+    <div class="card-body p-0">
+
+        <table class="table table-striped mb-0">
+            <thead class="table-dark">
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>ISBN</th>
+                    <th>Author</th>
+                    <th>Category</th>
+                    <th>Publisher</th>
+                    <th>Rack</th>
+                    <th>Qty</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                {% for book in books %}
+
+                <tr>
+                    <td>{{ book.bookid }}</td>
+                    <td>{{ book.name }}</td>
+                    <td>{{ book.isbn }}</td>
+                    <td>{{ book.author_name }}</td>
+                    <td>{{ book.category_name }}</td>
+                    <td>{{ book.publisher_name }}</td>
+                    <td>{{ book.rack_name }}</td>
+                    <td>{{ book.quantity }}</td>
+
+                    <td>
+                        <a href="{{ url_for('delete_book', bookid=book.bookid) }}"
+                           class="btn btn-danger btn-sm">
+                            Delete
+                        </a>
+                    </td>
+                </tr>
+
+                {% endfor %}
+            </tbody>
+
+        </table>
+
+    </div>
+</div>
+
+{% endblock %}
